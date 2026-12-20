@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220">
+<defs>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#daebe7"/></pattern>
+<g id="tree"><ellipse rx="19" ry="4" fill="#bedfd3"/><path d="M0 0V-32" stroke="#486d61" stroke-width="5"/><path d="M-17-16L-7-34H-13L0-61 13-34H7L17-16" fill="#5ab296"/><path d="M0-61L13-34H7L17-16H0" fill="#24876f"/></g>
+<g id="pin"><path d="M0 0C-7-10-20-22-20-35a20 20 0 1140 0C20-22 7-10 0 0" fill="currentColor"/><circle cy="-35" r="7" fill="white"/></g>
+<path id="road" d="M99 152C170 145 177 31 280 48S380 139 474 109 633 19 740 152"/>
+</defs>
+<path fill="#f1f9f7" d="M0 0H840V220H0Z"/><path fill="url(#grid)" d="M0 0H840V220H0Z"/>
+<path d="M0 170Q48 145 139 168T300 169 510 170 708 172 840 153V220H0" fill="#e0f2ea"/>
+<use href="#tree" transform="translate(39 165) scale(.74)"/><use href="#tree" transform="translate(65 167) scale(.48)"/><use href="#tree" transform="translate(578 60) scale(.6)"/><use href="#tree" transform="translate(600 61) scale(.82)"/><use href="#tree" transform="translate(795 166) scale(.93)"/><use href="#tree" transform="translate(766 167) scale(.5)"/>
+<g fill="none" stroke-linecap="round"><use href="#road" stroke="#579987" stroke-width="24"/><use href="#road" stroke="#88c9b2" stroke-width="20"/><use href="#road" stroke="white" stroke-dasharray="11 10" stroke-width="2.5"/></g>
+<path d="M99 152H732" stroke="#285fbb" stroke-width="4" stroke-dasharray="10 6"/><path fill="#285fbb" d="M716 143L740 152 716 161Z"/>
+<use href="#pin" x="99" y="152" color="#098066"/><use href="#pin" x="740" y="152" color="#285fbb"/>
+<g text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold"><text x="99" y="183">A</text><text x="740" y="183">B</text><text x="420" y="37" fill="#066d57">Distance</text><path d="M420 45v45" stroke="#087861" stroke-dasharray="4 3"/><text x="420" y="184" fill="#2456ad">Displacement</text></g></svg>
